@@ -6,7 +6,6 @@
 <p align="center">
   <a href="https://github.com/eng-suhail-hub"><img src="https://img.shields.io/badge/GitHub-eng--suhail--hub-0b2536?style=for-the-badge&logo=github&logoColor=67e8f9" alt="GitHub" /></a>
   <a href="https://wa.me/967774828276"><img src="https://img.shields.io/badge/WhatsApp-Contact-0b2536?style=for-the-badge&logo=whatsapp&logoColor=5eead4" alt="WhatsApp" /></a>
-  <a href="mailto:"><img src="https://img.shields.io/badge/OPEN_TO_TECHNICAL_CONNECTIONS-0b2536?style=for-the-badge&labelColor=0b2536&color=164e63" alt="Technical connections" /></a>
 </p>
 
 ## About
