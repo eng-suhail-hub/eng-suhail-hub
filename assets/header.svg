@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Suhail Abdolrahman — Software Engineer and Network Infrastructure Specialist</title>
+<desc id="desc">Dark navy profile banner with cyan and teal technical accents.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#102b40"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#7dd3fc" stroke-opacity=".09"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1200" height="340" rx="26" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="26" fill="url(#grid)"/>
+<circle cx="1030" cy="75" r="130" fill="#0891b2" opacity=".13" filter="url(#glow)"/>
+<circle cx="1080" cy="275" r="120" fill="#14b8a6" opacity=".12" filter="url(#glow)"/>
+<g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".72">
+  <path d="M820 78h90l30 30h70"/><path d="M865 132h60l30-30h90"/><path d="M900 190h70l30 30h95"/>
+  <circle cx="820" cy="78" r="5" fill="#22d3ee"/><circle cx="1010" cy="108" r="5" fill="#2dd4bf"/><circle cx="1045" cy="220" r="5" fill="#22d3ee"/>
+  <path d="M970 45v34m-17-17h34M1090 145v34m-17-17h34"/>
+</g>
+<g transform="translate(72 64)">
+  <rect x="0" y="0" width="5" height="196" rx="2.5" fill="url(#accent)"/>
+  <text x="30" y="58" fill="#e6f7ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="43" font-weight="750" letter-spacing="-.8">SUHAIL ABDOLRAHMAN</text>
+  <text x="32" y="91" fill="#7dd3fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="3.4" font-weight="600">SOFTWARE ENGINEER  /  NETWORK INFRASTRUCTURE</text>
+  <text x="32" y="145" fill="#d3e6f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19">Building practical software systems and reliable networks.</text>
+  <text x="32" y="178" fill="#8faebe" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16">Engineering • Automation • Systems Thinking</text>
+</g>
+<g transform="translate(1000 255)">
+  <rect x="0" y="0" width="130" height="42" rx="21" fill="#0b2536" stroke="#2dd4bf" stroke-opacity=".6"/>
+  <circle cx="20" cy="21" r="5" fill="#2dd4bf"/>
+  <text x="35" y="27" fill="#b9f5ed" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">BUILD • SOLVE</text>
+</g>
+</svg>
