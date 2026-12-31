@@ -4,14 +4,14 @@
 </p>
 
 <p align="center">
+  <img src="./assets/links.svg" width="100%" alt="Find me around the web" />
+</p>
+
+<p align="center">
   <a href="https://github.com/eng-suhail-hub"><img src="https://img.shields.io/badge/GitHub-Profile-0B2536?style=for-the-badge&logo=github&logoColor=67E8F9" alt="GitHub profile" /></a>
   <a href="https://www.instagram.com/l.s.h.y.l"><img src="https://img.shields.io/badge/Instagram-Follow-0B2536?style=for-the-badge&logo=instagram&logoColor=E879F9" alt="Instagram" /></a>
   <a href="https://www.facebook.com/l.s1h1y.l"><img src="https://img.shields.io/badge/Facebook-Connect-0B2536?style=for-the-badge&logo=facebook&logoColor=60A5FA" alt="Facebook" /></a>
   <a href="https://wa.me/967774828276"><img src="https://img.shields.io/badge/WhatsApp-Message-0B2536?style=for-the-badge&logo=whatsapp&logoColor=5EEAD4" alt="WhatsApp" /></a>
-</p>
-
-<p align="center">
-  <img src="./assets/links.svg" width="100%" alt="Find me around the web" />
 </p>
 
 <!-- ==================== ABOUT ==================== -->
