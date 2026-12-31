@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="title">
+<title id="title">Technologies and tools</title>
+<rect width="1000" height="350" rx="22" fill="#091a2b" stroke="#17394b"/>
+<text x="34" y="48" fill="#e2f5ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">TECHNOLOGIES &amp; TOOLS</text>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+<text x="35" y="94" fill="#67e8f9" font-size="13" font-weight="700" letter-spacing="1.5">LANGUAGES</text>
+<g fill="#0f3043" stroke="#1c5366"><rect x="35" y="108" width="85" height="32" rx="16"/><rect x="130" y="108" width="112" height="32" rx="16"/><rect x="252" y="108" width="105" height="32" rx="16"/><rect x="367" y="108" width="88" height="32" rx="16"/><rect x="465" y="108" width="70" height="32" rx="16"/></g>
+<g fill="#d4f5fb" font-size="13"><text x="57" y="129">PHP</text><text x="149" y="129">JavaScript</text><text x="272" y="129">TypeScript</text><text x="390" y="129">Kotlin</text><text x="484" y="129">SQL</text></g>
+<text x="35" y="180" fill="#5eead4" font-size="13" font-weight="700" letter-spacing="1.5">FRAMEWORKS &amp; APPLICATIONS</text>
+<g fill="#0f3043" stroke="#1c5366"><rect x="35" y="194" width="92" height="32" rx="16"/><rect x="137" y="194" width="94" height="32" rx="16"/><rect x="241" y="194" width="85" height="32" rx="16"/><rect x="336" y="194" width="75" height="32" rx="16"/><rect x="421" y="194" width="88" height="32" rx="16"/><rect x="519" y="194" width="90" height="32" rx="16"/><rect x="619" y="194" width="104" height="32" rx="16"/></g>
+<g fill="#d4f5fb" font-size="13"><text x="56" y="215">Laravel</text><text x="158" y="215">Node.js</text><text x="263" y="215">React</text><text x="353" y="215">Vite</text><text x="438" y="215">Flutter</text><text x="535" y="215">Android</text><text x="638" y="215">Jetpack</text></g>
+<text x="35" y="266" fill="#67e8f9" font-size="13" font-weight="700" letter-spacing="1.5">DATA • NETWORKS • PLATFORMS</text>
+<g fill="#0f3043" stroke="#1c5366"><rect x="35" y="280" width="88" height="32" rx="16"/><rect x="133" y="280" width="102" height="32" rx="16"/><rect x="245" y="280" width="82" height="32" rx="16"/><rect x="337" y="280" width="112" height="32" rx="16"/><rect x="459" y="280" width="102" height="32" rx="16"/><rect x="571" y="280" width="126" height="32" rx="16"/><rect x="707" y="280" width="93" height="32" rx="16"/><rect x="810" y="280" width="92" height="32" rx="16"/></g>
+<g fill="#d4f5fb" font-size="13"><text x="55" y="301">MySQL</text><text x="153" y="301">PostgreSQL</text><text x="266" y="301">SQLite</text><text x="355" y="301">MikroTik</text><text x="480" y="301">OpenWrt</text><text x="591" y="301">Cloudflare</text><text x="726" y="301">Docker</text><text x="828" y="301">Vercel</text></g>
+</g>
+</svg>
