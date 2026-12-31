@@ -1,81 +1,68 @@
-# Hi, I'm Suhail 👋
+<!-- PROFILE HEADER -->
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Suhail Abdolrahman — Software Engineer and Network Infrastructure Specialist" />
+</p>
 
-**Software Engineer | Network Infrastructure Specialist**
+<p align="center">
+  <a href="https://github.com/eng-suhail-hub"><img src="https://img.shields.io/badge/GitHub-eng--suhail--hub-0b2536?style=for-the-badge&logo=github&logoColor=67e8f9" alt="GitHub" /></a>
+  <a href="https://wa.me/967774828276"><img src="https://img.shields.io/badge/WhatsApp-Contact-0b2536?style=for-the-badge&logo=whatsapp&logoColor=5eead4" alt="WhatsApp" /></a>
+  <a href="mailto:"><img src="https://img.shields.io/badge/OPEN_TO_TECHNICAL_CONNECTIONS-0b2536?style=for-the-badge&labelColor=0b2536&color=164e63" alt="Technical connections" /></a>
+</p>
 
-I build practical software systems and design, deploy, and troubleshoot network infrastructure. My work combines hands-on engineering with research and technical problem-solving: understanding a real requirement, evaluating possible approaches, and delivering a solution that works in practice.
+## About
 
-## About Me
+I'm **Suhail Abdolrahman Abdo Al-Hattami**, a software engineer and network infrastructure specialist. I build practical software systems and design, deploy, and troubleshoot network infrastructure. My work focuses on understanding real operational requirements, choosing suitable technologies, and delivering solutions that work reliably in practice.
 
-- 🎓 Bachelor's Degree in Information Technology — Civilization University (2026).
-- 💻 2+ years focused on software systems and application development.
-- 🌐 7+ years of experience in networking and infrastructure.
-- 🚀 Built, sold, and deployed business software for real business owners.
-- 🧩 Comfortable learning unfamiliar technologies and domains through structured research, experimentation, and problem-solving.
+- 🎓 **Education:** Bachelor's Degree in Information Technology — Civilization University (2026)
+- 💻 **Software engineering:** 2+ years focused on software systems and application development
+- 🌐 **Networking:** 7+ years of experience in networking and infrastructure
+- 🚀 Built, sold, and deployed business software for real business owners
+- 🧩 Interested in maintainable engineering, automation, and understanding systems end to end
 
-I value maintainable engineering, practical solutions, and understanding the systems behind the tools I use.
-
-## Areas of Expertise
-
-### Software Engineering
-- Business applications and point-of-sale systems
-- Backend development, REST APIs, and system integration
-- Web and mobile application development
-- Database design and data workflows
-- Authentication, licensing, and automation
-
-### Network Infrastructure
-- MikroTik RouterOS configuration and administration
-- Network design, routing, load balancing, and hotspot systems
-- Wireless access points and OpenWrt
-- Network monitoring, troubleshooting, and infrastructure planning
-- Linux-based systems and services
-
-## Technologies & Tools
-
-**Languages:** PHP, JavaScript, TypeScript, Kotlin, SQL
-
-**Backend & Web:** Laravel, Node.js, React, Vite, Tailwind CSS
-
-**Mobile:** Android, Jetpack Compose, Flutter, React Native
-
-**Databases:** MySQL, PostgreSQL, SQLite
-
-**Networking & Systems:** MikroTik RouterOS, OpenWrt, Linux
-
-**Platforms & Tools:** Cloudflare Workers, Docker, Vercel, Git, GitHub
+<p align="center">
+  <img src="./assets/expertise.svg" width="100%" alt="Software engineering and network infrastructure areas of expertise" />
+</p>
 
 ## Selected Projects
 
-### SuhailSoft POS
-A business and point-of-sale management system designed for small retail businesses. It brings together sales operations, inventory, purchasing, customer and supplier accounts, financial records, and business reporting in an Arabic RTL interface.
+<p align="center">
+  <img src="./assets/projects.svg" width="100%" alt="Selected software and network engineering projects" />
+</p>
 
-The system has been delivered and deployed for real business owners.
+### SuhailSoft POS
+A point-of-sale and business management system for small retail businesses. It brings together sales, inventory, purchasing, customer and supplier accounts, financial records, and business reporting in an Arabic RTL interface. The system has been delivered and deployed for real business owners.
 
 ### Suhail Network Inventory
-An Android application for discovering and documenting devices on local IPv4 networks. It supports network scanning, device inventory, IP address management, scan history, comparison, and local backup and restore.
+An Android application for discovering and documenting devices on local IPv4 networks. Its capabilities include network scanning, device inventory, IP address management, scan history, comparison, and local backup and restore.
 
 ### MikroTik Cards System
-A Laravel-based system that integrates payment webhook processing with automated voucher generation through MikroTik User Manager. It includes router connection management, queued generation, transaction logging, and an administration dashboard.
+A Laravel-based integration that connects payment webhook processing with automated voucher generation through MikroTik User Manager. It includes router connection management, queued generation, transaction logging, and an administration dashboard.
 
-[View repository](https://github.com/eng-suhail-hub/laravel-mikrotik-jeeb)
+[View the public repository](https://github.com/eng-suhail-hub/laravel-mikrotik-jeeb)
 
 ### SuhailSoft License Management
-A serverless licensing service built around Cloudflare Workers. It provides license verification endpoints, persistent license records, and Telegram-based administration, using digitally signed license data.
+A serverless licensing service built around Cloudflare Workers. It provides license verification endpoints, persistent license records, and Telegram-based administration using digitally signed license data.
 
 ### NetForge Planner
 An ongoing project exploring network planning and RF analysis through geographic maps and 3D environments. The planned platform brings together network topology, GIS-based planning, cable design, and wireless coverage visualization. Development is progressing in stages, beginning with the GIS foundation.
 
-## Education
+## Technologies & Tools
 
-**Bachelor's Degree in Information Technology**  
-Civilization University · 2026
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Languages, frameworks, databases, networking and platform tools" />
+</p>
+
+**Additional tools and technologies:** Tailwind CSS, React Native, SQLite, PostgreSQL, MySQL, Git, and GitHub.
+
+## Background
+
+My experience spans business application development and hands-on network infrastructure. On the software side, I work with backend services, REST APIs, databases, web and mobile interfaces, integrations, and licensing workflows. On the infrastructure side, I work with MikroTik RouterOS, routing, load balancing, hotspot systems, wireless access points, OpenWrt, Linux, and network troubleshooting.
 
 ## Contact
 
-- **GitHub:** [github.com/eng-suhail-hub](https://github.com/eng-suhail-hub)
-- **WhatsApp:** [Message me](https://wa.me/967774828276)
-- **Phone:** +967 774 828 276
+- **GitHub:** [@eng-suhail-hub](https://github.com/eng-suhail-hub)
+- **WhatsApp:** [+967 774 828 276](https://wa.me/967774828276)
 
----
-
-*Building practical solutions through engineering, research, and continuous learning.*
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Building practical solutions through engineering" />
+</p>
