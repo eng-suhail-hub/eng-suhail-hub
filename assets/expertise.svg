@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="title">
+<title id="title">Core engineering domains</title>
+<defs><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="228" rx="22" fill="#091a2b" stroke="#17394b"/>
+<text x="34" y="47" fill="#e2f5ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">TWO CONNECTED ENGINEERING DOMAINS</text>
+<rect x="34" y="70" width="448" height="125" rx="16" fill="#0d2639" stroke="#1b5365"/>
+<rect x="518" y="70" width="448" height="125" rx="16" fill="#0d2639" stroke="#1b5365"/>
+<g transform="translate(60 99)" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="46" height="46" rx="9"/><path d="M10 14h26M10 23h26M10 32h17"/>
+</g>
+<text x="125" y="119" fill="#67e8f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">SOFTWARE ENGINEERING</text>
+<text x="125" y="148" fill="#b5cbd8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Business systems • APIs • Web &amp; mobile</text>
+<text x="125" y="170" fill="#b5cbd8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Databases • Licensing • Automation</text>
+<g transform="translate(544 99)" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="23" cy="23" r="8"/><circle cx="23" cy="23" r="20"/><path d="M23 3v12m0 16v12M3 23h12m16 0h12"/>
+</g>
+<text x="610" y="119" fill="#5eead4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">NETWORK INFRASTRUCTURE</text>
+<text x="610" y="148" fill="#b5cbd8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Routing • MikroTik • Wireless systems</text>
+<text x="610" y="170" fill="#b5cbd8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">OpenWrt • Linux • Monitoring</text>
+</svg>
